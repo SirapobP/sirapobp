@@ -27,7 +27,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const fs = require('fs');
-            const username = 'OmegaOoh';
+            const username = 'SirapobP';
             const extraOrgs = ['Yet-Another-Software-Team'];
 
             const catalogData = JSON.parse(fs.readFileSync('.github/techstack-catalog.json', 'utf8'));
@@ -103,15 +103,16 @@ jobs:
 
             const categorized = {
               'Languages': [],
-              'Frameworks & Web': [],
-              'Tools & Databases': []
+              'Frameworks & Libraries': [],
+              'Cloud & DevOps': [],
+              'Databases': []
             };
             const seen = new Set();
 
             for (const key of Object.keys(badgeCatalog)) {
               if (detected.has(key)) {
                 const item = badgeCatalog[key];
-                if (!seen.has(item.name)) {
+                if (!seen.has(item.name) && categorized[item.category]) {
                   seen.add(item.name);
                   categorized[item.category].push(item.badge);
                 }
