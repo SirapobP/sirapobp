@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sirapob Phasut (Omega)
 
 <div align="left">
-  <a href="https://github.com/OmegaOoh"><img src="https://img.shields.io/badge/SKE21-Kasetsart%20University-green?style=for-the-badge&logo=kasetsartuniversity" alt="KU SKE" /></a>
+  <a href="https://github.com/SirapobP"><img src="https://img.shields.io/badge/SKE21-Kasetsart%20University-green?style=for-the-badge&logo=kasetsartuniversity" alt="KU SKE" /></a>
 </div>
 
 > **Software Developer | Software & Knowledge Engineering Student at Kasetsart University**  
@@ -44,8 +44,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://ghstats.dev/api/card?username=OmegaOoh&theme=github-dark" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmegaOoh&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img src="https://ghstats.dev/api/card?username=SirapobP&theme=github-dark" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SirapobP&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 </div>
 
 <br/>
